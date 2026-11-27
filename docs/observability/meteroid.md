@@ -104,7 +104,7 @@ The customer is the first identity found among `METEROID_CUSTOMER_ID_FROM`, sent
 |--------|----------|
 | `customer_org_alias` | The customer organization alias of the key or the request headers |
 | `customer_member_id` | The customer member id |
-| `end_user` | The end user of the key, else the request's `user` field |
+| `end_user` | The end user of the key, else the request's `user` field (`user=` of an SDK call) |
 | `team_id`, `team_alias` | The key's team |
 | `user_id` | The key's internal user |
 | `key_alias` | The key's alias |
